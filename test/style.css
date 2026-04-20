@@ -1,0 +1,27 @@
+table, td, th{
+    border: 2px solid black;
+    border-collapse: collapse;
+}
+table{
+    width: 600px;
+    margin: auto;
+}
+
+th{
+    background-color: gray;
+}
+td{
+    background-color: bisque;
+    text-align: center;
+}
+
+/* #firstRow{
+    height: 60px;
+}
+
+#myTD{
+    width: 150px;
+} */
+tr:hover{
+    background-color: brown;
+}
